@@ -1,0 +1,1 @@
+# delmagang.github.io
